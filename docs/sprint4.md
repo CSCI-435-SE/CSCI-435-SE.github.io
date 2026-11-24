@@ -5,7 +5,7 @@ hide:
 
 # Sprint 4: Feature Completion & Release
 
-**Nov 24 &ndash; Dec 15 &middot; All deliverables due Dec 15, 11:59 PM (course evaluation due Dec 4) &middot; 100 points (12% of course grade)**
+**Nov 24 &ndash; Dec 15 &middot; All deliverables due Dec 15, 11:59 PM (course evaluation due Dec 4 for 5 pts) &middot; 100 points (12% of course grade)**
 
 Sprint 4 is the last sprint. Its goal is to finish your team feature end to end, close your carryovers, and ship a final release of your project. The issue backlog, PR workflow, and general expectations carry forward; see [Sprint 3](sprint3.md) for anything not explicitly changed here. This page covers what is **new or different** in Sprint 4.
 
@@ -43,7 +43,7 @@ Sprint 4 is the last sprint. Its goal is to finish your team feature end to end,
 - **Lower scope minimum** (D1): one small issue less than in previous sprints.
 - **Any kind of issue counts** toward the minimum: team feature sub-issues, carryovers, bug fixes, hardening, and tech debt.
 - **Code reviews must say what was checked** (item 3 in "Things that must improve").
-- **Final report** (D6) adds the status of your team feature and a project retrospective. The suite health and mutation testing sections are removed.
+- **Final report** (D6) adds the status of your team feature and a project retrospective.
 - **Course evaluation** (D9), due Dec 4.
 - **Removed:** mutation testing and the mid-sprint check-in.
 
@@ -143,9 +143,8 @@ Same format as Sprint 1 ([D6 in Sprint 1](sprint1.md#d6-sprint-report)), with th
 - **Project retrospective** (new section). Looking back at the whole project (Sprints 0 to 4), not only this sprint:
     - What worked well in your team's process, and what you would keep.
     - What you would do differently if you started the project again.
-    - How your use of AI tools changed over the semester, and what you learned about using them well.
+    - How your team's use of AI tools changed over the semester (for example, in specs, code, tests, and reviews), and what the team learned about using them well.
 - Carryovers from Sprint 3 and what changed.
-- **Removed:** the suite health and mutation testing sections from Sprint 3.
 
 **Submit to:** `docs/sprint4/report.md` (or `.pdf`, `.docx`). If you submit Markdown, check that it renders on GitHub.
 
@@ -171,9 +170,9 @@ Each team member must complete the Sprint 4 reflection survey individually. The 
 
 **Due: Dec 4, 11:59 PM.**
 
-This course is still evolving: the sprint structure, the deliverables, the AI tools, and how they are graded all changed this semester based on what we learned with you. Your evaluation decides what changes next year. Specific comments help most: what helped you learn, what felt like busywork, and what you would change.
+We would like to hear from you. This course is still evolving and your feedback is fundamental to improve the course. Please let us know what went well, what helped you learn, and what you would change to improve the course. Any feedback is welcome about topics, lectures, sprint structure,  deliverables, AI tools, grading, etc. 
 
-Complete the official W&M course evaluation, then confirm it in the Blackboard item "Course Evaluation Confirmation" by Dec 4. Evaluations are anonymous: the instructor sees only combined results, after final grades are submitted. We only record that you confirmed.
+Please fill out the official W&M course evaluation at [evals.wm.edu](https://evals.wm.edu/) and then submit a confirmation on the Blackboard item "Course Evaluation Confirmation." Evaluations are anonymous: the instructor sees only combined results, after final grades are submitted. We only record that you confirmed.
 
 ---
 
@@ -229,7 +228,7 @@ Push the following to your team's GitHub repository **by Dec 15, 11:59 PM**:
 - `docs/sprint4/report.md` (or `.pdf` or `.docx`), including the team feature status and project retrospective (D6)
 - Final release tag pushed and GitHub release created after the last merge (D7)
 - D8 reflection survey submitted individually by **Dec 15, 11:59 PM**
-- **D9 course evaluation completed and confirmed on Blackboard by Dec 4, 11:59 PM**
+- D9 course evaluation confirmed on Blackboard by Dec 4
 
 ---
 
