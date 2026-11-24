@@ -170,7 +170,7 @@ Each team member must complete the Sprint 4 reflection survey individually. The 
 
 **Due: Dec 4, 11:59 PM.**
 
-We would like to hear from you. This course is still evolving and your feedback is fundamental to improve the course. Please let us know what went well, what helped you learn, and what you would change to improve the course. Any feedback is welcome about topics, lectures, sprint structure,  deliverables, AI tools, grading, etc. 
+We would like to hear from you. This course is still evolving and your feedback is fundamental to improving the course. Please let us know what went well, what helped you learn, and what you would change to improve the course. Any feedback is welcome about topics, lectures, sprint structure, deliverables, AI tools, grading, etc. 
 
 Please fill out the official W&M course evaluation at [evals.wm.edu](https://evals.wm.edu/) and then submit a confirmation on the Blackboard item "Course Evaluation Confirmation." Evaluations are anonymous: the instructor sees only combined results, after final grades are submitted. We only record that you confirmed.
 
