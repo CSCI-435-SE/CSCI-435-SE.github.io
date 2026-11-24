@@ -13,6 +13,9 @@ software engineering workflow: agile sprints, code review, CI, testing, and real
 ## Announcements
 
 
+<span class="wm-announcement-date">November 24, 2026</span> &mdash; **Final presentation requirements are posted.** Presentations are on **December 1 and 3** in random order, so every team must be ready on December 1. Slides (PDF) are due on Blackboard by **December 1 at 12:20 PM**. See the [Final Presentation requirements](presentations/final/).
+{: .wm-announcement }
+
 <span class="wm-announcement-date">November 24, 2026</span> &mdash; **Sprint 4 is open.** All deliverables are due **December 15 at 11:59 PM**; the course evaluation (D9) is due **December 4**. See the [Sprint 4 requirements](sprint4/) for what is new.
 {: .wm-announcement }
 

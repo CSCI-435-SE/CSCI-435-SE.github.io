@@ -13,7 +13,7 @@ The teams will give two kinds of in-class presentations throughout the semester:
 |---|---|---|---|---|
 | **Sprint 0 Lightning Talk** | Sep 22 | 10 min + 2 min Q&A | 30 pts | [Full spec →](presentations/lt0.md) |
 | **Sprints 1–2 Lightning Talk** | Oct 20 | 10 min + 2 min Q&A | 30 pts | [Full spec →](presentations/lt2.md) |
-| **Final Presentation** | Dec 1 & 3 | TBD | TBD | Details posted later |
+| **Final Presentation** | Dec 1 & 3 | 15 min + 5 min Q&A | 100 pts | [Full spec →](presentations/final.md) |
 
 ## New-tech showcases
 
