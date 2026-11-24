@@ -18,7 +18,7 @@ Sprint 4 is the last sprint of the semester. Its goal is to **finish your team f
 
     - No merge without an approval on the latest commit.
     - Spec review on the issue, saying what was checked.
-    - Code review on the PR, saying what was checked or run.
+    - Code review on the PR, saying what was checked.
     - Every code PR links its issue.
     - Real AI logs.
     - Test Evidence table in every PR; expected values not copied from the code's output.
@@ -31,7 +31,7 @@ Sprint 4 is the last sprint of the semester. Its goal is to **finish your team f
 
 ### Before you begin
 
-- **Plan the rest of your team feature in the first days.** List what is left (acceptance criteria not met, sub-issues not done, bugs found in reviews), write or update the sub-issues, and get their specs reviewed. In Sprint 3, teams that split the feature late ran out of time at the end of the chain.
+- **Plan the rest of your team feature in the first days.** List what is left (acceptance criteria not met, sub-issues not done, bugs found in reviews), write or update the sub-issues, and get their specs reviewed. In Sprint 3, teams that split the feature late had issues that could not start until other issues were merged, and those were finished on the last day with little time for review.
 - **Order your work by dependencies.** If one issue blocks another, merge the blocking PR first and early. If a blocked issue cannot finish in time, move it out at planning time, not on the last day.
 - **Open PRs early.** Reviews need time, and the end of the semester is busy for everyone.
 - **The final presentations (Dec 1 and Dec 3) are graded separately.** See [Final Presentations](presentations/final.md). They show your Sprint 3 and Sprint 4 work, so plan what you will demo.
@@ -40,10 +40,10 @@ Sprint 4 is the last sprint of the semester. Its goal is to **finish your team f
 
 ### What is new in Sprint 4
 
-- **Lower scope minimum** (D1): one small issue less than in previous sprints.
+- **Lower scope minimum** (D1): about half of previous sprints.
 - **Any kind of issue counts** toward the minimum: team feature sub-issues, carryovers, bug fixes, hardening, and tech debt.
 - **Code reviews must say what was checked** (item 3 in "Things that must improve").
-- **Final report** (D6) adds the status of your team feature and a project retrospective.
+- **Final report** (D6) adds a project summary, the status of your team feature, and a project retrospective.
 - **Course evaluation** (D9), due Dec 4.
 - **Removed:** mutation testing and the mid-sprint check-in.
 
@@ -59,7 +59,7 @@ These rules carry over from Sprint 3 and will be graded strictly. Item 3 is new.
 
 **3. Code reviews must show what was checked (new).** The same standard now applies to code reviews. In Sprint 3, every PR was approved before merging, but many approvals did not show any checking:
 
-- **Every approval should state what the reviewer checked or ran**: which acceptance criteria were checked and how, which tests were run locally, and what was tried by hand.
+- **Every approval should state what the reviewer checked**: for example, whether the code meets each acceptance criterion, which cases and error paths were considered, whether the tests cover the acceptance criteria and their expected values are justified, and any design or maintainability concerns.
 - **A re-approval after "changes requested" should state what was re-checked.** "Changes look good!" does not say whether the requested changes were made.
 - **AI may help draft a review, but you are responsible for it.** Edit the draft, check its claims, and remove any template text before posting.
 
@@ -81,8 +81,8 @@ Same process as Sprint 2 ([D1](sprint2.md#d1-sprint-backlog)), including the pri
 
 | Role | Minimum issues |
 |---|---|
-| Each CSCI 435 member | at least 1 medium issue + 1 small issue (or equivalent story points) |
-| Each CSCI 535 (grad) member | at least 2 medium issues (or equivalent story points) |
+| Each CSCI 435 member | at least 1 medium issue (or equivalent story points) |
+| Each CSCI 535 (grad) member | at least 1 medium issue + 1 small issue (or equivalent story points) |
 
 **Any kind of issue counts:** sub-issues of your team feature, carryovers, bug fixes (including bugs found in reviews), hardening issues (see [Sprint 3, D1](sprint3.md#d1-sprint-backlog)), and tech debt recorded in your PRs. Finishing your team feature comes first.
 
@@ -112,11 +112,21 @@ Same as Sprint 3 ([D4](sprint3.md#d4-code-changes-and-pull-requests)), including
 
 **Test suite.** Your team introduces no new test failures: any test your team's changes break must be fixed by the end of the sprint. Skipping a test or disabling a CI check requires a linked issue and a reason in a code comment. If your fork has no CI that runs your tests, include in the PR description the command(s) you ran and a summary of the results (passed, failed, skipped).
 
-**Reviewers** use the code review rubric from [Sprint 1, D4](sprint1.md#d4-code-changes-and-pull-requests) with the test evidence line from Sprint 3, and follow item 3 in "Things that must improve":
+**Reviewers** post a review comment using this rubric, and the comment states what was checked (item 3 in "Things that must improve"). The **Notes** column explains each score in one or two sentences.
+
+````markdown
+## Code Review
 
 | Criterion | Score (1–10) | Notes |
 |---|---|---|
-| Test evidence: does every AC have a test? Are the expected values justified? Which tests did you run locally? | | |
+| Correctness: does the change do what the issue asked? | | |
+| Test coverage: are tests present and meaningful? | | |
+| Test evidence: does every AC have a test? Are the expected values justified? | | |
+| Code quality: consistent style, clear naming, no unnecessary duplication | | |
+| Documentation: inline comments and PR description are clear | | |
+| AI transparency: if AI was used, is there evidence of human verification? | | |
+| Overall: would you merge this as-is? | | |
+````
 
 ---
 
@@ -132,6 +142,8 @@ Same requirements as Sprint 1 ([D5](sprint1.md#d5-ai-logs)) and the [AI Log Inst
 
 Same format as Sprint 1 ([D6 in Sprint 1](sprint1.md#d6-sprint-report)), with these additions:
 
+- **Project summary** (new section). In a few sentences or bullets, describe how the system itself changed from your Sprint 0 release to your final release: what it can do now that it could not do before, what works better, and which parts of the system changed most.
+
 - **Team feature status** (new section). A table with one row per acceptance criterion of your team feature (from the feature issue and its sub-issues):
 
     | Acceptance criterion | Status | Evidence |
@@ -140,10 +152,11 @@ Same format as Sprint 1 ([D6 in Sprint 1](sprint1.md#d6-sprint-report)), with th
 
     Below the table, explain in a few sentences what is left and why. Be honest: an accurate "Partial" is better than an unsupported "Works."
 
-- **Project retrospective** (new section). Looking back at the whole project (Sprints 0 to 4), not only this sprint:
-    - What worked well in your team's process, and what you would keep.
-    - What you would do differently if you started the project again.
-    - How your team's use of AI tools changed over the semester (for example, in specs, code, tests, and reviews), and what the team learned about using them well.
+- **Project retrospective** (new section). Looking back at the whole project (Sprints 0 to 4), not only this sprint. Answer each question in a few sentences, specific to your team's experience:
+    - What worked well in your team's process (including testing and reviews), and what you would do differently if you started again.
+    - How your team's use of AI tools changed over the semester, and what the team learned about using them well.
+    - What was hardest about understanding and changing a large, existing open-source project, and how your understanding of its architecture grew.
+    - One or two concrete pieces of advice for a team starting this project next year.
 - Carryovers from Sprint 3 and what changed.
 
 **Submit to:** `docs/sprint4/report.md` (or `.pdf`, `.docx`). If you submit Markdown, check that it renders on GitHub.
@@ -187,7 +200,7 @@ Sprint 4 is worth **100 points** (12% of the course grade). D1, D6, and D7 are g
 | D3 - Design Decisions | 5 | Individual. At least one non-trivial decision per issue, with alternatives |
 | D4 - Pull Requests | 27 | Individual. See detail below |
 | D5 - AI Logs | 5 | Individual. Real logs, correctly named, linked from the issue or PR |
-| D6 - Final Report | 15 | Team. Completeness, specificity, quality of evidence; team feature status; project retrospective |
+| D6 - Final Report | 15 | Team. Completeness, specificity, quality of evidence; project summary; team feature status; project retrospective |
 | D7 - Final Release | 5 | Team. Tag follows convention; created after the last merge; release description summarizes changes and feature status |
 | D8 - Reflection Survey | 8 | Individual. Required for completion |
 | D9 - Course Evaluation | 5 | Individual. Confirmed on Blackboard by Dec 4 |
@@ -203,7 +216,7 @@ The D4 score is the aggregate across all your PRs, normalized to 27 points.
 | Tests written or updated appropriately; Test Evidence section complete, with every AC covered and expected values justified | 6 |
 | PR description explains what changed and why; Tech Debt section present; issue linked | 3 |
 | CI passes (or manual verification documented); no new test failures | 3 |
-| Code reviewed using the rubric; review states what was checked or run; PR merged only after an approval on the latest commit | 2 |
+| Code reviewed using the rubric; review states what was checked; PR merged only after an approval on the latest commit | 2 |
 | **Total per PR** | **20** |
 
 Reviews you write for teammates are also part of your D4 score: an approval that does not state what was checked (item 3 in "Things that must improve") lowers the review criterion for that PR.
@@ -225,7 +238,7 @@ Push the following to your team's GitHub repository **by Dec 15, 11:59 PM**:
 - Issue bodies with user stories or bug reports, acceptance criteria, and design decisions with alternatives; spec review comments on each issue (D2, D3)
 - All PRs merged after an approval on the latest commit; each PR description links its issue and includes the Tech Debt and Test Evidence sections; code review on each PR stating what was checked (D4)
 - AI logs in `ai-logs/sprint4/<github-username>/`, named `YYYY-MM-DD_<tool>_<short-slug>.md`, linked from the issue or PR (D5)
-- `docs/sprint4/report.md` (or `.pdf` or `.docx`), including the team feature status and project retrospective (D6)
+- `docs/sprint4/report.md` (or `.pdf` or `.docx`), including the project summary, team feature status, and project retrospective (D6)
 - Final release tag pushed and GitHub release created after the last merge (D7)
 - D8 reflection survey submitted individually by **Dec 15, 11:59 PM**
 - D9 course evaluation confirmed on Blackboard by Dec 4
