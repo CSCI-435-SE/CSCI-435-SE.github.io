@@ -86,7 +86,8 @@ Important dates (college dates in **bold**):
 - **Oct 26 &mdash; Last day to withdraw**
 - **Nov 3 &mdash; Election Day, no class**
 - Nov 10 &mdash; New-tech showcase, round 2
-- Nov 17 & 19 &mdash; In-class project working sessions (instructor away)
+- Nov 17 & 19 &mdash; Optional in-class project working sessions
+- **Nov 24 &mdash; No class (instructor away)**
 - **Nov 25&ndash;29 &mdash; Thanksgiving Break, no class**
 - Dec 1 & 3 &mdash; Final project presentations
 - **Dec 4 &mdash; Last day of classes**
@@ -135,7 +136,7 @@ No curves will be applied to any individual component or to the total score for 
 The project unfolds across 5 sprints (S0&ndash;S4). Full detail on timing and exact expectations for each item below will be provided on the [Sprints](sprints.md) and [Presentations](presentations.md) pages. Briefly:
 
 - **Sprint 0 &mdash; team/project setup & system learning** &mdash; team formation, initial planning, and getting familiar with the codebase, small but meaningful change to the project that walks the team through most of the real software engineering steps (e.g., understanding the code, making the change, testing it, opening a pull request, getting it reviewed).
-- **Sprints 1&ndash;4 &mdash; project development & release** &mdash; each follows the same pattern: the team plans and prioritizes its backlog for the sprint, then builds, extends, fixes, or improves the system, producing a release with its full set of artifacts (issues, pull requests, code, tests, etc.), a short live demo, AI logs, a written report, and other relevant data.
+- **Sprints 1&ndash;4 &mdash; project development & release** &mdash; each follows the same pattern: the team plans and prioritizes its backlog for the sprint, then builds, extends, fixes, or improves the system, producing a release with its full set of artifacts (issues, pull requests, code, tests, etc.), AI logs, a written report, and other relevant data.
 - **Presentations** &mdash; short check-ins (2 rounds) where each team briefly reports on its project's status, decisions, and plans, plus one final presentation at the end of the semester where each team presents its finished project in full.
 - **New-tech showcases** &mdash; short demo sessions (2 rounds) where students present a modern software engineering tool or technology.
 - **Graduate students (CSCI 535):** each sprint specifies a minimum number of tasks/issues for graduate students that is at least 10% higher than for undergraduates (CSCI 435), and graduate students are expected to give exceptional presentations/showcases, showing greater technical depth, handling audience questions thoughtfully, and delivering a stronger overall presentation.
