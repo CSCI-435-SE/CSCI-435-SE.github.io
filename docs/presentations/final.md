@@ -3,11 +3,11 @@ hide:
   - navigation
 ---
 
-# Final Presentation: Dec 1 & 3
+# Final Project Presentation: Dec 1 & 3
 
 **Dec 1 and Dec 3, 12:30 PM &middot; 15 minutes per team + 5 minutes Q&A &middot; 100 points (9% of course grade)**
 
-The final presentation covers your team's **Sprint 3 work** (including your team feature) and your **plan for Sprint 4**. See [Slide and Presentation Guidance](#slide-and-presentation-guidance) at the bottom of this page for expectations on slides and delivery.
+The final project presentation covers your team's **Sprint 3 work** (including your team feature) and your **plan for Sprint 4**. See [Slide and Presentation Guidance](#slide-and-presentation-guidance) at the bottom of this page for expectations on slides and delivery.
 
 All team members must come to class on **both days** to present.
 
