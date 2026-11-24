@@ -5,9 +5,9 @@ hide:
 
 # Sprint 4: Feature Completion & Release
 
-**Nov 24 &ndash; Dec 15 &middot; All deliverables due Dec 15, 11:59 PM (course evaluation due Dec 4 for 5 pts) &middot; 100 points (12% of course grade)**
+**Nov 24 &ndash; Dec 15 &middot; All deliverables due Dec 15, 11:59 PM (course evaluation due Dec 4) &middot; 100 points (12% of course grade)**
 
-Sprint 4 is the last sprint. Its goal is to finish your team feature end to end, close your carryovers, and ship a final release of your project. The issue backlog, PR workflow, and general expectations carry forward; see [Sprint 3](sprint3.md) for anything not explicitly changed here. This page covers what is **new or different** in Sprint 4.
+Sprint 4 is the last sprint of the semester. Its goal is to **finish your team feature end to end**, close your carryovers, and ship a final release of your project. The issue backlog, PR workflow, and general expectations carry forward; see [Sprint 3](sprint3.md) for anything not explicitly changed here. This page covers what is **new or different** in Sprint 4.
 
 ---
 
@@ -59,8 +59,8 @@ These rules carry over from Sprint 3 and will be graded strictly. Item 3 is new.
 
 **3. Code reviews must show what was checked (new).** The same standard now applies to code reviews. In Sprint 3, every PR was approved before merging, but many approvals did not show any checking:
 
-- **Every approval states what the reviewer checked or ran**: which acceptance criteria were checked and how, which tests were run locally, and what was tried by hand.
-- **A re-approval after "changes requested" states what was re-checked.** "Changes look good!" does not say whether the requested changes were made.
+- **Every approval should state what the reviewer checked or ran**: which acceptance criteria were checked and how, which tests were run locally, and what was tried by hand.
+- **A re-approval after "changes requested" should state what was re-checked.** "Changes look good!" does not say whether the requested changes were made.
 - **AI may help draft a review, but you are responsible for it.** Edit the draft, check its claims, and remove any template text before posting.
 
 **4. Link PRs and issues.** Every code PR must link the issue it addresses. Use `Closes #<issue>` in the PR description and attach issues and code PRs to the `Sprint 4` milestone.
