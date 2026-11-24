@@ -34,7 +34,7 @@ Sprint 4 is the last sprint of the semester. Its goal is to **finish your team f
 - **Plan the rest of your team feature in the first days.** List what is left (acceptance criteria not met, sub-issues not done, bugs found in reviews), write or update the sub-issues, and get their specs reviewed. In Sprint 3, teams that split the feature late had issues that could not start until other issues were merged, and those were finished on the last day with little time for review.
 - **Order your work by dependencies.** If one issue blocks another, merge the blocking PR first and early. If a blocked issue cannot finish in time, move it out at planning time, not on the last day.
 - **Open PRs early.** Reviews need time, and the end of the semester is busy for everyone.
-- **The final presentations (Dec 1 and Dec 3) are graded separately.** See [Final Presentations](presentations/final.md). They show your Sprint 3 and Sprint 4 work, so plan what you will demo.
+- **The final presentations (Dec 1 and Dec 3) are graded separately.** See [Final Presentations](presentations/final.md). They cover your Sprint 3 work and your plan for Sprint 4.
 
 ---
 

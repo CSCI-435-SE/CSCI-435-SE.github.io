@@ -7,19 +7,7 @@ hide:
 
 **Dec 1 and Dec 3, 12:30 PM &middot; 15 minutes per team + 5 minutes Q&A &middot; 100 points (9% of course grade)**
 
-The final presentation covers your **whole project**, with a **focus on Sprints 3 and 4** and your team feature. It is your team's chance to show what you built this semester, how you built it, and what you learned. See [Slide and Presentation Guidance](#slide-and-presentation-guidance) at the bottom of this page for expectations on slides and delivery.
-
-**What "whole project, focus on Sprints 3&ndash;4" means:**
-
-| Section | Scope |
-|---|---|
-| Project and outcomes | Metrics for Sprint 3, plus the trend across Sprints 1 to 4 |
-| Three main features | The team feature (Sprints 3&ndash;4) plus two other features from **Sprints 2 to 4** |
-| Requirements and decisions | The team feature (Sprints 3&ndash;4) |
-| Quality evidence | Sprints 3&ndash;4 |
-| AI and tools | The whole semester (Sprint 0 to Sprint 4) |
-| Sprint 4 status and plan | Sprint 4 |
-| Lessons learned and future work | The whole semester |
+The final presentation covers your team's **Sprint 3 work** (including your team feature) and your **plan for Sprint 4**. See [Slide and Presentation Guidance](#slide-and-presentation-guidance) at the bottom of this page for expectations on slides and delivery.
 
 All team members must come to class on **both days** to present.
 
@@ -31,38 +19,35 @@ All team members must come to class on **both days** to present.
 - **Order:** random, drawn in class. **Every team must be ready to present on Dec 1.**
 - **Duration:** 15 minutes + 5 minutes Q&A
 - **Submission:** every team uploads its slides as a PDF to Blackboard by **12:20 PM on Dec 1**, including teams that present on Dec 3.
-- **Points:** 100 total (10 + 20 + 15 + 15 + 15 + 5 + 10 + 10 pts)
+- **Points:** 100 total (10 + 20 + 15 + 15 + 15 + 15 + 10 pts)
 - **Format:** team-level presentation: any team member may present any section. Every member should be prepared to speak to any part and answer Q&A questions on any section.
 
 **Flexibility:** the per-section times shown in each heading below are suggestions only. Your team is free to organize the presentation as you see fit (including section order and time per section), as long as all information requirements are covered and the total stays within 15 minutes.
 
 ---
 
-## Section 1: Project and Outcomes (1.5 min)
+## Section 1: Project and Sprint 3 Outcomes (1.5 min)
 
 **Intro:** briefly remind the audience what your project is and what it does. Keep it short.
 
-**Metrics:** show, on one slide (a table works well):
+**Metrics:** show, on one slide (a table works well): issues completed, story points delivered, and percentage of the Sprint 3 backlog completed.
 
-- Sprint 3: issues completed, story points delivered, and percentage of the Sprint 3 backlog completed
-- The trend across Sprints 1 to 4 (Sprint 4 so far): percentage of backlog completed and story points delivered per sprint
-
-If completion was below 100% in any sprint, explain briefly what was not completed and **why**. If the trend changed (up or down), explain what drove the change.
+If completion was below 100%, explain briefly what was not completed and **why**. If 100%, explain what was key to achieving that.
 
 ---
 
-## Section 2: Three Main Features (4 min)
+## Section 2: Three Main Features from Sprint 3 (4 min)
 
-Present the **three most significant features** your team built. **One must be your team feature** (the one posted as an issue for Sprints 3&ndash;4). The other two can come from **Sprints 2 to 4**.
+Present the **three most significant features** your team worked on in Sprint 3. **One must be your team feature** (the one posted as an issue for Sprints 3&ndash;4).
 
 **Team feature (about 2 min):**
 
 - What the feature does and why it matters to the project's users
-- How it works, shown with screenshots of the running feature or a short video clip (no code screenshots)
-- An **architecture diagram** showing the components the feature touches and how they interact
-- What works today and what is still left (details go in Section 6)
+- What works at the end of Sprint 3, shown with screenshots of the running feature or a short video clip (no code screenshots)
+- A simple diagram of the main components the feature touches and how they interact. A diagram often explains a feature faster than words.
+- What does not work yet. Be honest: showing the real state is better than overstating it.
 
-**Two other features (about 1 min each):**
+**Two other Sprint 3 features (about 1 min each):**
 
 - What the feature does and why it matters
 - Screenshots of the running feature or a short video clip
@@ -91,9 +76,9 @@ This section is about your **team feature**.
 
 ---
 
-## Section 4: Quality Evidence (2 min)
+## Section 4: Quality Evidence (2.5 min)
 
-Show evidence from Sprints 3&ndash;4, not claims:
+Show evidence from Sprint 3, not claims:
 
 - **Testing:** how your team decided the expected values in its tests (the "source of expected value" in your Test Evidence tables). Give one example where this mattered.
 - **Mutation testing:** what the surviving mutants revealed about your tests, with one concrete example of a gap you found and fixed.
@@ -101,29 +86,19 @@ Show evidence from Sprints 3&ndash;4, not claims:
 
 ---
 
-## Section 5: AI and Tools (2 min)
+## Section 5: AI and Tools in Sprint 3 (2 min)
 
-Look back at the **whole semester**, from Sprint 0 to Sprint 4:
-
-- How your team's use of AI tools changed over the semester (for example, in specs, code, tests, and reviews), and why
+- How your team used AI tools in Sprint 3 (for example, in specs, code, tests, mutation testing, and reviews)
 - **One case where AI helped a lot** and **one case where it failed or misled you**, with what you learned from each
-- How your team verified AI output, and how that changed over time
-- Which tools from the new-tech showcases (if any) your team actually used, and for what
+- How your team verified AI output
 
 ---
 
-## Section 6: Sprint 4 Status and Plan (1.5 min)
+## Section 6: Lessons and Sprint 4 Plan (2.5 min)
 
-- What your team has completed in Sprint 4 so far
-- What remains until Dec 15, especially for the team feature
+- What your team learned in Sprint 3, and what you are changing in Sprint 4 as a result (process, planning, AI use, collaboration)
+- Your plan to finish the team feature by Dec 15: the remaining work and how it is split
 - The main risk to finishing, and what you will do about it
-
----
-
-## Section 7: Lessons Learned and Future Work (1.5 min)
-
-- What your team would do differently if you started the project again (process, planning, AI use, collaboration)
-- What should be built or fixed next, if another team continued your project
 
 ---
 
@@ -131,14 +106,13 @@ Look back at the **whole semester**, from Sprint 0 to Sprint 4:
 
 | Criterion | What earns full credit |
 |---|---|
-| **1. Project and outcomes (10 pts)** | Sprint 3 metrics and the Sprints 1&ndash;4 trend are accurate and shown on a dedicated, readable slide. Shortfalls and changes in the trend are explained honestly. |
-| **2. Three main features (20 pts)** | The team feature is explained clearly, with readable visual evidence and an architecture diagram of the components it touches. Two other features from Sprints 2&ndash;4 are explained with visual evidence. |
+| **1. Project and Sprint 3 outcomes (10 pts)** | Sprint 3 metrics are accurate and shown on a dedicated, readable slide. Shortfalls are explained honestly. |
+| **2. Three main features (20 pts)** | The team feature is explained clearly, with readable visual evidence, a simple diagram of the main components it touches, and an honest account of what does not work yet. Two other Sprint 3 features are explained with visual evidence. |
 | **3. Requirements and decisions (15 pts)** | The evolution of the team feature's spec is shown with concrete examples. The breakdown and estimation are explained, including what was missed. Two real decisions are explained with alternatives, rationale, and who decided. |
-| **4. Quality evidence (15 pts)** | Testing, mutation testing, and code review are each supported by a concrete example from Sprints 3&ndash;4. Evidence is shown, not claimed. |
-| **5. AI and tools (15 pts)** | The change in AI use over the semester is described specifically. One success and one failure are presented with what was learned. Verification practices and showcase tools used are addressed. |
-| **6. Sprint 4 status and plan (5 pts)** | Current status, remaining work, and the main risk are specific and realistic. |
-| **7. Lessons learned and future work (10 pts)** | Lessons are specific to the team's experience, not generic. Future work is concrete. |
-| **8. Delivery (10 pts)** | Presented on time. Slides support the talk; they do not replace it. Any team member can speak to any section. Each section includes a brief, honest reflection on what the team would improve. |
+| **4. Quality evidence (15 pts)** | Testing, mutation testing, and code review are each supported by a concrete example from Sprint 3. Evidence is shown, not claimed. |
+| **5. AI and tools (15 pts)** | Sprint 3 AI use is described specifically. One success and one failure are presented with what was learned. Verification practices are addressed. |
+| **6. Lessons and Sprint 4 plan (15 pts)** | Lessons are specific to the team's Sprint 3 experience, not generic, and lead to concrete changes. The Sprint 4 plan and main risk are specific and realistic. |
+| **7. Delivery (10 pts)** | Presented on time. Slides support the talk; they do not replace it. Any team member can speak to any section. Each section includes a brief, honest reflection on what the team would improve. |
 
 ---
 
