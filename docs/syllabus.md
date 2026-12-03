@@ -149,7 +149,7 @@ Strategies to prepare for the exam:
 
 - Attend lectures and participate in in-class discussion and quizzes.
 - Review the case studies and examples discussed for each topic.
-- Read the materials posted on the course site for each class.
+- Follow the [Final Exam: Format and Study Guide](final-exam.md), which lists the topics and readings the exam covers.
 
 ## 13. Late policy, attendance, and communication
 

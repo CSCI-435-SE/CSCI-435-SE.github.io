@@ -13,14 +13,17 @@ software engineering workflow: agile sprints, code review, CI, testing, and real
 ## Announcements
 
 
+<span class="wm-announcement-date">December 3, 2026</span> &mdash; **The final exam format and study guide is posted.** The exam is on **December 9, 9:00 AM&ndash;12:00 PM**. See the [Final Exam: Format and Study Guide](final-exam/) for the format, topics, and sample questions.
+{: .wm-announcement }
+
 <span class="wm-announcement-date">November 24, 2026</span> &mdash; **Final presentation requirements are posted.** Presentations are on **December 1 and 3** in random order, so every team must be ready on December 1. Slides (PDF) are due on Blackboard by **December 1 at 12:20 PM**. See the [Final Presentation requirements](presentations/final/).
 {: .wm-announcement }
 
 <span class="wm-announcement-date">November 24, 2026</span> &mdash; **Sprint 4 is open.** All deliverables are due **December 15 at 11:59 PM**; the course evaluation (D9) is due **December 4**. See the [Sprint 4 requirements](sprint4/) for what is new.
 {: .wm-announcement }
 
-<span class="wm-announcement-date">November 12, 2026</span> &mdash; **Schedule update:** reading assignments on Blackboard are due **Nov 18, 20, and 30**, plus optional extra credit due **Dec 4**. See the [Schedule](schedule/).
-{: .wm-announcement }
+<!-- <span class="wm-announcement-date">November 12, 2026</span> &mdash; **Schedule update:** reading assignments on Blackboard are due **Nov 18, 20, and 30**, plus optional extra credit due **Dec 4**. See the [Schedule](schedule/).
+{: .wm-announcement } -->
 
 <!-- <span class="wm-announcement-date">November 5, 2026</span> &mdash; **New-Tech Showcase 2 is Tuesday, November 10.** Claim your team's tool by **Friday, November 6, at noon** in the Zulip **#showcases** channel. See the [Showcase 2 requirements](showcase2/).
 {: .wm-announcement } -->

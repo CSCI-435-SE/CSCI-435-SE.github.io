@@ -41,5 +41,5 @@ This schedule is subject to change with notice &mdash; check back periodically. 
 | Dec 1 | Tue | **Final project presentations, part 1**<br><span class='wm-sched-sub'>Sprint 3 work and Sprint 4 plan: outcomes; three main features, including the team feature; requirements and decisions; quality evidence; AI and tools; lessons and Sprint 4 plan</span><br><span class='wm-sched-links'>[Final presentation requirements](presentations/final.md)</span> |  |
 | Dec 3 | Thu | **Final project presentations, part 2**<br><span class='wm-sched-sub'>Sprint 3 work and Sprint 4 plan</span><br><span class='wm-sched-links'>[Final presentation requirements](presentations/final.md)</span> |  |
 | Dec 4 | Fri | &mdash; | Last day of classes; course evaluation due (Sprint 4, D9) |
-| Dec 9 | Wed | &mdash; | Final exam, 9:00 AM&ndash;12:00 PM |
+| Dec 9 | Wed | &mdash; | Final exam, 9:00 AM&ndash;12:00 PM<br>[Format and study guide](final-exam.md) |
 | Dec 15 | Tue | &mdash; | Project due, end of day; Sprint 4/Final ends |

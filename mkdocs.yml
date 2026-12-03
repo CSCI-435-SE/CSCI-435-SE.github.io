@@ -27,6 +27,7 @@ nav:
     - Showcase 1: showcase1.md
     - Showcase 2: showcase2.md
     - Showcase Tools: showcase-tools.md
+  - Final Exam: final-exam.md
   - Resources: resources.md
   - Glossary: glossary.md
 
@@ -63,6 +64,9 @@ markdown_extensions:
   - admonition
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
   - toc:
       title: On This Page
       permalink: true
